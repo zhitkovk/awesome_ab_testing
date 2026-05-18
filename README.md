@@ -17,6 +17,7 @@
 3. [Apple's article with an extensive list of MDE formulas for different scenarios (e.g. how to estimate MDE in case of ratio metric)](https://arxiv.org/abs/2305.16459)
 4. [Ozon's article about AB testing with an advanced case of the MDE formula (multiple groups and multiple comparisons correction) \[RU\]](https://habr.com/ru/companies/ozontech/articles/712306/)
 5. [Booking's sample size calculator. Not only conversion metrics are included(!)](https://bookingcom.github.io/powercalculator/)
+6. [SaaS A/B Test Sample Size Calculator for Trial-to-Paid Conversion](https://trial-to-paid-conversion-sample-size-calculator.vercel.app/) - Browser-only calculator for SaaS trial-to-paid conversion experiments, with baseline rate, MDE, power, and confidence inputs.
 6. [Kirill Kochnev's article discussing the consequences of unequal sample sizes on power of an AB test (e.g. what will happen to power if you split your auditory as 30/70 instead of 50/50)\[RU\]](https://koch-kir.medium.com/мощность-а-в-теста-с-неравными-выборками-4859ce2ddb13)
 
 ### Global lift
