@@ -68,3 +68,4 @@
 1. [Must read article with simulations for different statistical criteria. IMHO: the code for the simulations is as interesting as the rest of the article](https://vkteam.medium.com/practitioners-guide-to-statistical-tests-ed2d580ef04f)
 2. [Very cool textbook by Michael Clark. All the most popular statistical models coded from scratch in R and sometimes in Python. E.g. you can check the maximum likelihood code for the logistic regression](https://m-clark.github.io/models-by-example/zi.html)
 3. [Friendly Econometrics textbook \[RU\]. One of the best introductions to the linear regression, that I have seen.](https://books.econ.msu.ru/Introduction-to-Econometrics/)
+4. [A/B testing case studies from company engineering blogs and talks (Netflix, Booking, Spotify, DoorDash, Yandex, Avito and others), each with a short digest of the method: CUPED, sequential tests, switchbacks, ratio metrics, interference](https://effectsize.io/cases/ab-testing/)
